@@ -1,0 +1,190 @@
+{
+  "sword": {
+    "none": {
+      "1": {
+        "advancedMaterialCost": 10,
+        "elementAdvancedMaterialCost": 0,
+        "newName": "",
+        "newImage": "",
+        "baseStatBonus": {
+          "health": 2,
+          "speed": 2,
+          "mind": 1,
+          "handling": 1,
+          "offensiveStats": {
+            "sharpDamage": 3,
+            "bluntDamage": 0,
+            "burnDamage": 0,
+            "pierce": 1,
+            "lethality": 1
+          },
+          "defensiveStats": {
+            "sharpResistance": 2,
+            "bluntResistance": 0,
+            "burnResistance": 1,
+            "guard": 1
+          }
+        },
+        "newAbilities": []
+      }
+    },
+    "fire": {
+      "2": {
+        "advancedMaterialCost": 0,
+        "elementAdvancedMaterialCost": 0,
+        "newName": "",
+        "newImage": "",
+        "baseStatBonus": {
+          "health": 0,
+          "speed": 0,
+          "mind": 0,
+          "handling": 0,
+          "offensiveStats": {
+            "sharpDamage": 0,
+            "bluntDamage": 0,
+            "burnDamage": 0,
+            "pierce": 0,
+            "lethality": 0
+          },
+          "defensiveStats": {
+            "sharpResistance": 0,
+            "bluntResistance": 0,
+            "burnResistance": 0,
+            "guard": 0
+          }
+        },
+        "newAbilities": []
+      },
+      "3": {
+        "advancedMaterialCost": 0,
+        "elementAdvancedMaterialCost": 0,
+        "newName": "",
+        "newImage": "",
+        "baseStatBonus": {
+          "health": 0,
+          "speed": 0,
+          "mind": 0,
+          "handling": 0,
+          "offensiveStats": {
+            "sharpDamage": 0,
+            "bluntDamage": 0,
+            "burnDamage": 0,
+            "pierce": 0,
+            "lethality": 0
+          },
+          "defensiveStats": {
+            "sharpResistance": 0,
+            "bluntResistance": 0,
+            "burnResistance": 0,
+            "guard": 0
+          }
+        },
+        "newAbilities": []
+      },
+      "4": {
+        "advancedMaterialCost": 0,
+        "elementAdvancedMaterialCost": 0,
+        "newName": "",
+        "newImage": "",
+        "baseStatBonus": {
+          "health": 0,
+          "speed": 0,
+          "mind": 0,
+          "handling": 0,
+          "offensiveStats": {
+            "sharpDamage": 0,
+            "bluntDamage": 0,
+            "burnDamage": 0,
+            "pierce": 0,
+            "lethality": 0
+          },
+          "defensiveStats": {
+            "sharpResistance": 0,
+            "bluntResistance": 0,
+            "burnResistance": 0,
+            "guard": 0
+          }
+        },
+        "newAbilities": []
+      },
+      "5": {
+        "advancedMaterialCost": 0,
+        "elementAdvancedMaterialCost": 0,
+        "newName": "",
+        "newImage": "",
+        "baseStatBonus": {
+          "health": 0,
+          "speed": 0,
+          "mind": 0,
+          "handling": 0,
+          "offensiveStats": {
+            "sharpDamage": 0,
+            "bluntDamage": 0,
+            "burnDamage": 0,
+            "pierce": 0,
+            "lethality": 0
+          },
+          "defensiveStats": {
+            "sharpResistance": 0,
+            "bluntResistance": 0,
+            "burnResistance": 0,
+            "guard": 0
+          }
+        },
+        "newAbilities": []
+      },
+      "6": {
+        "advancedMaterialCost": 0,
+        "elementAdvancedMaterialCost": 0,
+        "newName": "",
+        "newImage": "",
+        "baseStatBonus": {
+          "health": 0,
+          "speed": 0,
+          "mind": 0,
+          "handling": 0,
+          "offensiveStats": {
+            "sharpDamage": 0,
+            "bluntDamage": 0,
+            "burnDamage": 0,
+            "pierce": 0,
+            "lethality": 0
+          },
+          "defensiveStats": {
+            "sharpResistance": 0,
+            "bluntResistance": 0,
+            "burnResistance": 0,
+            "guard": 0
+          }
+        },
+        "newAbilities": []
+      },
+      "7": {
+        "advancedMaterialCost": 0,
+        "elementAdvancedMaterialCost": 0,
+        "newName": "",
+        "newImage": "",
+        "baseStatBonus": {
+          "health": 0,
+          "speed": 0,
+          "mind": 0,
+          "handling": 0,
+          "offensiveStats": {
+            "sharpDamage": 0,
+            "bluntDamage": 0,
+            "burnDamage": 0,
+            "pierce": 0,
+            "lethality": 0
+          },
+          "defensiveStats": {
+            "sharpResistance": 0,
+            "bluntResistance": 0,
+            "burnResistance": 0,
+            "guard": 0
+          }
+        },
+        "newAbilities": []
+      }
+    }
+  }
+}
